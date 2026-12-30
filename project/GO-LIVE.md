@@ -22,6 +22,8 @@ Send the preview link and ask them to try it **on their phone** (most customers 
 - [ ] Send a test message from the contact form
 - [ ] Anything they want changed or taken off
 
+- [ ] Before launch, delete the `office/` folder (the sample office system, only there for Kev to try)
+
 ## 2. Permission for the customer photos ⚠️ (the only real blocker)
 
 The gallery photos came from customers' Google reviews. Putting them on Reface's own website needs each customer's OK,
