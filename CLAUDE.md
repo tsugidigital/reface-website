@@ -69,6 +69,9 @@ Keep it separate from Zain's personal website, TSUGI and other client projects. 
 - `PREVIEW = True` in `tools/pages/parts.py` adds a noindex tag so search engines ignore the site until launch.
   `SITE_URL` there is the full site address, used for the link-preview picture `assets/img/share.jpg` (WhatsApp/Facebook).
   At launch: `PREVIEW = False`, `SITE_URL = "https://www.refacegroup.co.uk/"`, add a `CNAME` file. Steps in `project/GO-LIVE.md`.
+- `office/index.html`: a clickable sample of the Reface office system for Kev to try (made-up customers only, noindex, not linked
+  from the site, not made by `build.py`). Never put real customers, prices or proposals in it: this repo is public.
+  Take it off before the site goes live.
 - `project/`: the project guide (`README.md`) and the go-live checklist (`GO-LIVE.md`). Keep them up to date.
 - `tools/tests/`: browser checks (Playwright) to run before every update; `check-phone.js` first. The scripts that make the
   Room designer pictures are in the private project files (they use the supplier brochures), not in this public repo.
